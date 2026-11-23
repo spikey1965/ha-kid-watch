@@ -2,6 +2,8 @@
 
 See what each of your children is watching or using right now, how much screen time they've had today, and what they've been up to this evening. Pause their internet, set a bedtime, turn on SafeSearch or block apps with one tap. Kid Watch works with [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome), your TVs, and Plex.
 
+📖 **Full guide with screenshots and a live demo:** [Kid Watch parental controls for Home Assistant](https://mymediabuild.uk/home-assistant-parental-controls-kid-watch/)
+
 > **Beta (v0.2.0).** It has been tested against a real AdGuard Home (v0.107.79) with Home Assistant 2026.9 and 2026.10, first in a sandbox and now in a real home. Please [open an issue](https://github.com/spikey1965/ha-kid-watch/issues) if something doesn't work on your setup.
 
 <p>
