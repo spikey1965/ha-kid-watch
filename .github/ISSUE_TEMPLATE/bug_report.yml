@@ -1,0 +1,36 @@
+name: Bug report
+description: Something on the card is wrong, missing or broken.
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for reporting this. The more of the form you fill in, the quicker it gets fixed.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you expect, and what did the card show or do instead?
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: Card version and Home Assistant version
+      placeholder: e.g. card 0.2.0, Home Assistant 2026.11.2
+    validations:
+      required: true
+  - type: input
+    id: setup
+    attributes:
+      label: What you connected (AdGuard Home, TVs, Plex) and their versions
+  - type: textarea
+    id: config
+    attributes:
+      label: Your card YAML
+      description: The card's configuration from the dashboard editor. Remove anything private.
+      render: yaml
+  - type: textarea
+    id: screenshot
+    attributes:
+      label: Screenshot
+      description: Drag an image in here.

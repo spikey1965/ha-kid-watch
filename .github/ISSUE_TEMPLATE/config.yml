@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Step-by-step guide and live demo
+    url: https://mymediabuild.uk/home-assistant-parental-controls-kid-watch/
+    about: Setup steps, every option and troubleshooting.
+  - name: Want a new feature or a card for something else?
+    url: https://mymediabuild.uk/custom-home-assistant-cards/
+    about: Custom cards and changes can be made to order.
