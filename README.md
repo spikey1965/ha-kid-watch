@@ -4,14 +4,16 @@
 
 See what each of your children is watching or using right now, how much screen time they've had today, and what they've been up to this evening. Pause their internet, set a bedtime, turn on SafeSearch or block apps with one tap. Kid Watch works with [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome), your TVs, and Plex.
 
-📖 **Full guide with screenshots and a live demo:** [Kid Watch parental controls for Home Assistant](https://mymediabuild.uk/home-assistant-parental-controls-kid-watch/)
+📖 [Step-by-step guide and live demo](https://mymediabuild.uk/home-assistant-parental-controls-kid-watch/) · ☕ [Buy me a coffee](https://buymeacoffee.com/bobgreggr)
 
-> **Beta (v0.2.0).** It has been tested against a real AdGuard Home (v0.107.79) with Home Assistant 2026.9 and 2026.10, first in a sandbox and now in a real home. Please [open an issue](https://github.com/spikey1965/ha-kid-watch/issues) if something doesn't work on your setup.
+[![Open your Home Assistant instance and open a repository inside the Home Assistant Community Store.](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=spikey1965&repository=ha-kid-watch&category=integration)
 
 <p>
 <img src="images/card.png" width="360" alt="Kid Watch card: Emma is watching Stranger Things on Netflix, rated 15, with screen time, controls and a timeline">
 <img src="images/tv-popup.png" width="360" alt="TV pop-up: a 15-rated show above Emma's age limit, with Pause and Turn off TV">
 </p>
+
+> **Beta (v0.2.0).** It has been tested against a real AdGuard Home (v0.107.79) with Home Assistant 2026.9 and 2026.10, first in a sandbox and now in a real home. Please [open an issue](https://github.com/spikey1965/ha-kid-watch/issues) if something doesn't work on your setup.
 
 ## What it does
 
@@ -88,7 +90,9 @@ The first time you use Marketplace, tick **I understand the risks and agree** an
 
 **On a version older than 2026.11?** Marketplace is still called HACS there. Use **Download** in place of Install and **⋮ → Custom repositories** in place of Add from link.
 
-**By hand:** copy `custom_components/kid_watch` into your `config/custom_components/` folder and restart Home Assistant.
+### By hand
+
+copy `custom_components/kid_watch` into your `config/custom_components/` folder and restart Home Assistant.
 
 The dashboard card comes with the integration. You don't need to add a resource.
 
