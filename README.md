@@ -1,5 +1,7 @@
 # Kid Watch for Home Assistant
 
+[![Validate](https://github.com/spikey1965/ha-kid-watch/actions/workflows/validate.yml/badge.svg?branch=main)](https://github.com/spikey1965/ha-kid-watch/actions/workflows/validate.yml) [![Release](https://img.shields.io/github/v/release/spikey1965/ha-kid-watch)](https://github.com/spikey1965/ha-kid-watch/releases/latest) [![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-support-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/bobgreggr)
+
 See what each of your children is watching or using right now, how much screen time they've had today, and what they've been up to this evening. Pause their internet, set a bedtime, turn on SafeSearch or block apps with one tap. Kid Watch works with [AdGuard Home](https://github.com/AdguardTeam/AdGuardHome), your TVs, and Plex.
 
 📖 **Full guide with screenshots and a live demo:** [Kid Watch parental controls for Home Assistant](https://mymediabuild.uk/home-assistant-parental-controls-kid-watch/)
