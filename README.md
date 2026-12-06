@@ -37,14 +37,14 @@ See what each of your children is watching or using right now, how much screen t
 
 ## Languages
 
-Kid Watch speaks **English, Deutsch, Français, Italiano, Español, Nederlands, Polski and Português** (including Brazilian Portuguese).
+Kid Watch speaks English, Deutsch, Français, Italiano, Español, Nederlands, Polski and Português (including Brazilian Portuguese).
 
-- The **setup screens** and **entity names** follow each user's language in Home Assistant.
-- The **card** follows your language too. To choose one for a card, add `language: de` (`en`, `de`, `fr`, `it`, `es`, `nl`, `pl`, `pt`, `pt-BR`).
-- **Alerts and the timeline** use Home Assistant's system language (**Settings → System → General**), because they're written once for everyone.
+- The setup screens and entity names follow each user's language in Home Assistant.
+- The card follows your language too. To choose one for a card, add `language: de` (`en`, `de`, `fr`, `it`, `es`, `nl`, `pl`, `pt`, `pt-BR`).
+- Alerts and the timeline use Home Assistant's system language (**Settings → System → General**), because they're written once for everyone.
 - Age ratings (U, PG, 12, 15, 18, TV-MA…) stay as they are, since they're official names.
 
-Spotted a wrong word in your language? Please [open an issue](https://github.com/spikey1965/ha-kid-watch/issues).
+If you spot a wrong word in your language, please [open an issue](https://github.com/spikey1965/ha-kid-watch/issues).
 
 ## What it can and can't see
 
@@ -55,6 +55,7 @@ Spotted a wrong word in your language? Please [open an issue](https://github.com
   - Many smart TVs (Samsung, LG) only report the app name.
 - **It can't see** single pages, searches, or which YouTube video is playing. HTTPS hides those.
 - **It can't see** anything on mobile data, or on a device that uses its own DNS (private DNS, VPNs, iCloud Private Relay). For phones away from home, use Apple Screen Time or Google Family Link alongside Kid Watch.
+- **Age ratings** come from what the TV or Plex reports. Shows without a rating never trigger an alert.
 
 ### Stop iCloud Private Relay hiding a child's browsing
 
@@ -66,7 +67,6 @@ On iPhones, iPads and Macs with iCloud+, Private Relay sends Safari's lookups th
 ```
 
 Their devices then show "Private Relay is unavailable on this network" at home and use your normal DNS. iCloud itself (Photos, backups, iMessage, icloud.com) keeps working, and adults' devices keep Private Relay.
-- **Age ratings** come from what the TV or Plex reports. Shows without a rating never trigger an alert.
 
 ## What you need
 
@@ -74,7 +74,7 @@ Their devices then show "Private Relay is unavailable on this network" at home a
 - **Optional:** the [Plex integration](https://www.home-assistant.io/integrations/plex/) in Home Assistant. Then each child's Plex profile follows them to any TV.
 - **Optional:** your TVs or streaming boxes in Home Assistant as media players (Apple TV, Android TV, Samsung, LG, Roku…).
 
-**Tip:** give each child's device a fixed address in your router, and turn off "private Wi-Fi address" (iPhone/iPad) or "randomised MAC" (Android) for your home network. Then the device keeps the same address. Naming the devices in AdGuard Home (**Settings → Client settings**) makes them easy to pick.
+Give each child's device a fixed address in your router, and turn off "private Wi-Fi address" (iPhone/iPad) or "randomised MAC" (Android) for your home network, so the device keeps the same address. Naming the devices in AdGuard Home (**Settings → Client settings**) makes them easy to pick.
 
 ## Install
 
@@ -88,13 +88,13 @@ Because it's a beta, Marketplace shows a short code such as `f5fa069` instead of
 
 The first time you use Marketplace, tick **I understand the risks and agree** and click **Continue**.
 
-**On a version older than 2026.11?** Marketplace is still called HACS there. Use **Download** in place of Install and **⋮ → Custom repositories** in place of Add from link.
+On a version older than 2026.11, Marketplace is still called HACS. Use **Download** in place of Install and **⋮ → Custom repositories** in place of Add from link.
 
 ### By hand
 
-copy `custom_components/kid_watch` into your `config/custom_components/` folder and restart Home Assistant.
+Copy `custom_components/kid_watch` into your `config/custom_components/` folder and restart Home Assistant.
 
-The dashboard card comes with the integration. You don't need to add a resource.
+The dashboard card comes with the integration, so you don't need to add a resource.
 
 ## Set up
 
