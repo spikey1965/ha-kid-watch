@@ -174,4 +174,4 @@ Kid Watch keeps only today's activity: the timeline, top sites and alerts. It's 
 
 ## Licence
 
-MIT
+GPL-3.0-or-later, see [LICENSE](LICENSE). Copyright (C) 2026 My Media Build. Up to and including v0.2.0 it was released under the MIT licence.
